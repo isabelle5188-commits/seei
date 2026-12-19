@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEEI | 西非电梯工程公司 - 安装、维保、疑难诊断与备件供应</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: {
+              DEFAULT: '#262626',
+              dark: '#1E1E1E',
+              light: '#333333',
+              text: '#1F2937'
+            },
+            brand: {
+              DEFAULT: '#EA580C',
+              hover: '#C2410C',
+              light: '#FB923C',
+              soft: '#FFF7ED'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', '"Noto Sans SC"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-charcoal-text font-sans antialiased selection:bg-brand selection:text-white overflow-x-hidden">
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 bg-charcoal/95 backdrop-blur-md border-b border-white/10 shadow-md"></header>
+
+  <main class="pt-20">
+    <!-- 1. Hero 英雄区 -->
+    <section class="relative pt-16 pb-20 lg:pt-28 lg:pb-28 bg-charcoal-dark text-white overflow-hidden">
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=2000&q=80"
+          alt="精密机械与电梯工程车间"
+          class="w-full h-full object-cover object-center opacity-50"
+          onerror="this.style.display='none'"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-charcoal-dark/95 via-charcoal-dark/80 to-charcoal-dark/45"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal-dark via-transparent to-charcoal-dark/40"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand/20 border border-brand/40 text-brand-light text-xs sm:text-sm font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand"></span>
+            <span data-i18n="hero_badge">多哥洛美 · 20+ 年西非电梯工程经验</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] mb-6" data-i18n="hero_title">
+            专业电梯工程，驱动西非稳步前行
+          </h1>
+
+          <p class="text-base sm:text-lg text-neutral-200 leading-relaxed mb-10 max-w-2xl" data-i18n="hero_subtitle">
+            凭借在西非（多哥洛美及周边地区）超过 20 年的一线实战经验，SEEI 为商业大楼、酒店、医院与高端住宅提供针对当地高温、高湿与电网波动环境定制的电梯安装、预防性维保、疑难诊断与 24/7 紧急抢修服务。
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 mb-16">
+            <a href="/services" class="inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-hover text-white font-bold px-8 py-4 rounded-lg shadow-lg shadow-brand/30 transition-all hover:-translate-y-0.5 text-center">
+              <span data-i18n="hero_cta_primary">探索电梯服务</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="/about" class="inline-flex items-center justify-center gap-2 bg-transparent hover:bg-white/10 border-2 border-white/70 text-white font-bold px-8 py-4 rounded-lg transition-all text-center">
+              <span data-i18n="hero_cta_secondary">关于我们</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 pt-8 border-t border-white/15">
+          <div class="bg-charcoal/80 backdrop-blur-md border border-white/10 rounded-xl p-5 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-lg bg-brand/20 text-brand-light flex items-center justify-center font-extrabold text-lg shrink-0">20+</div>
+            <div>
+              <h3 class="font-bold text-white" data-i18n="metric1_title">20+ 年一线经验</h3>
+              <p class="text-xs text-neutral-300 mt-0.5" data-i18n="metric1_desc">深谙西非气候与电力环境挑战</p>
+            </div>
+          </div>
+          <div class="bg-charcoal/80 backdrop-blur-md border border-white/10 rounded-xl p-5 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-lg bg-brand/20 text-brand-light flex items-center justify-center font-extrabold text-sm shrink-0">24/7</div>
+            <div>
+              <h3 class="font-bold text-white" data-i18n="metric2_title">24/7 紧急响应</h3>
+              <p class="text-xs text-neutral-300 mt-0.5" data-i18n="metric2_desc">全天候待命，快速解除停梯故障</p>
+            </div>
+          </div>
+          <div class="bg-charcoal/80 backdrop-blur-md border border-white/10 rounded-xl p-5 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-lg bg-brand/20 text-brand-light flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-white" data-i18n="metric3_title">洛美本地备件库</h3>
+              <p class="text-xs text-neutral-300 mt-0.5" data-i18n="metric3_desc">高频核心备件现货直发，减少停机</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 核心服务图文概览（链接到 /services） -->
+    <section class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
+          <div>
+            <span class="text-brand font-bold text-xs tracking-widest uppercase" data-i18n="srv_eyebrow">ELEVATOR SERVICES</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-charcoal mt-2" data-i18n="srv_title">全生命周期电梯工程与维保服务</h2>
+          </div>
+          <a href="/services" class="inline-flex items-center gap-2 text-sm font-bold text-brand hover:text-brand-hover shrink-0">
+            <span data-i18n="hub_enter">进入独立页面</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <a href="/services" class="reveal bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:border-brand/40 transition-all group flex flex-col">
+            <div class="h-44 overflow-hidden bg-charcoal">
+              <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80" alt="电梯安装工程" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-extrabold text-brand">01</span>
+                <h3 class="text-lg font-bold text-charcoal mt-1 mb-2" data-i18n="srv1_title">电梯安装工程</h3>
+                <p class="text-xs text-slate-600 leading-relaxed" data-i18n="srv1_desc">提供商业客梯、重型货梯、医用病床梯与观光梯的井道勘测、规范安装与精密调试。</p>
+              </div>
+              <span class="text-xs font-bold text-brand mt-4 inline-block" data-i18n="hub_enter">进入独立页面 →</span>
+            </div>
+          </a>
+
+          <a href="/services" class="reveal bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:border-brand/40 transition-all group flex flex-col">
+            <div class="h-44 overflow-hidden bg-charcoal">
+              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="预防性维修与保养" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-extrabold text-brand">02</span>
+                <h3 class="text-lg font-bold text-charcoal mt-1 mb-2" data-i18n="srv2_title">预防性维修与保养</h3>
+                <p class="text-xs text-slate-600 leading-relaxed" data-i18n="srv2_desc">多元化工程团队协同执行周期性巡检，降低意外停梯率并延长核心部件寿命。</p>
+              </div>
+              <span class="text-xs font-bold text-brand mt-4 inline-block" data-i18n="hub_enter">进入独立页面 →</span>
+            </div>
+          </a>
+
+          <a href="/services" class="reveal bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:border-brand/40 transition-all group flex flex-col">
+            <div class="h-44 overflow-hidden bg-charcoal">
+              <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80" alt="疑难故障诊断与维修" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-extrabold text-brand">03</span>
+                <h3 class="text-lg font-bold text-charcoal mt-1 mb-2" data-i18n="srv3_title">疑难故障诊断与维修</h3>
+                <p class="text-xs text-slate-600 leading-relaxed" data-i18n="srv3_desc">专攻复杂机械与电控故障，覆盖多品牌混杂系统、停产机型与主板级修复。</p>
+              </div>
+              <span class="text-xs font-bold text-brand mt-4 inline-block" data-i18n="hub_enter">进入独立页面 →</span>
+            </div>
+          </a>
+
+          <a href="/services" class="reveal bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl hover:border-brand/40 transition-all group flex flex-col">
+            <div class="h-44 overflow-hidden bg-charcoal">
+              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="电梯现代化改造与安全升级" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-extrabold text-brand">04</span>
+                <h3 class="text-lg font-bold text-charcoal mt-1 mb-2" data-i18n="srv4_title">电梯现代化改造与安全升级</h3>
+                <p class="text-xs text-slate-600 leading-relaxed" data-i18n="srv4_desc">升级智能控制柜、节能曳引机、光幕门保护与轿厢内饰，提升安全与舒适度。</p>
+              </div>
+              <span class="text-xs font-bold text-brand mt-4 inline-block" data-i18n="hub_enter">进入独立页面 →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 项目案例图库（链接到 /projects） -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
+          <div>
+            <span class="text-brand font-bold text-xs tracking-widest uppercase" data-i18n="proj_eyebrow">OUR PROJECTS</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-charcoal mt-2" data-i18n="proj_title">西非地区经过验证的标杆电梯工程</h2>
+          </div>
+          <a href="/projects" class="inline-flex items-center gap-2 text-sm font-bold text-brand hover:text-brand-hover shrink-0">
+            <span data-i18n="hub_enter">进入独立页面</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <a href="/projects" class="reveal relative h-72 rounded-2xl overflow-hidden group shadow-md">
+            <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=800&q=80" alt="商业写字楼" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-dark via-charcoal-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-5">
+              <h3 class="text-lg font-bold text-white" data-i18n="proj1_title">商业写字楼</h3>
+              <p class="text-neutral-200 text-xs mt-1" data-i18n="proj1_desc">高频群控调度优化，保障高峰期办公出行畅通。</p>
+            </div>
+          </a>
+
+          <a href="/projects" class="reveal relative h-72 rounded-2xl overflow-hidden group shadow-md">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="豪华酒店" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-dark via-charcoal-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-5">
+              <h3 class="text-lg font-bold text-white" data-i18n="proj2_title">豪华酒店</h3>
+              <p class="text-neutral-200 text-xs mt-1" data-i18n="proj2_desc">静音平稳乘坐体验与景观观光梯专项护理。</p>
+            </div>
+          </a>
+
+          <a href="/projects" class="reveal relative h-72 rounded-2xl overflow-hidden group shadow-md">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80" alt="医院与医疗中心" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-dark via-charcoal-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-5">
+              <h3 class="text-lg font-bold text-white" data-i18n="proj3_title">医院与医疗中心</h3>
+              <p class="text-neutral-200 text-xs mt-1" data-i18n="proj3_desc">医用梯精准平层、停电应急切换与极速抢修。</p>
+            </div>
+          </a>
+
+          <a href="/projects" class="reveal relative h-72 rounded-2xl overflow-hidden group shadow-md">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80" alt="高端住宅公寓" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-dark via-charcoal-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-5">
+              <h3 class="text-lg font-bold text-white" data-i18n="proj4_title">高端住宅公寓</h3>
+              <p class="text-neutral-200 text-xs mt-1" data-i18n="proj4_desc">长周期高性价比维保，守护业主日常安心出行。</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 团队与备件快捷横幅（链接到 /about、/parts、/contact） -->
+    <section class="py-16 bg-charcoal text-white border-t border-neutral-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 reveal">
+          <span class="text-brand-light font-bold text-xs tracking-widest uppercase" data-i18n="about_eyebrow">ABOUT US</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mt-2 mb-3" data-i18n="about_title">全面提升西非电梯工程与安全标准</h2>
+          <p class="text-neutral-300 text-sm leading-relaxed mb-5" data-i18n="about_p2">我们最核心的优势在于由非洲、中国及国际资深工程师共同组成的多元协作团队——多语种无障碍沟通、跨领域技术互补，擅长攻克其他团队难以解决的复杂机械与电控故障。</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="/about" class="bg-white text-charcoal hover:bg-neutral-200 font-bold text-xs px-5 py-3 rounded-lg transition-colors" data-i18n="hub_about_desc">查看团队与详情</a>
+            <a href="/parts" class="bg-charcoal-light hover:bg-neutral-700 border border-neutral-600 text-white font-bold text-xs px-5 py-3 rounded-lg transition-colors" data-i18n="nav_parts">备件与物流</a>
+            <a href="/contact" class="bg-brand hover:bg-brand-hover text-white font-bold text-xs px-5 py-3 rounded-lg transition-colors" data-i18n="nav_emergency">24/7 紧急报修</a>
+          </div>
+        </div>
+        <div class="lg:col-span-5 reveal grid grid-cols-3 gap-3">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="现场总监" loading="lazy" class="h-44 w-full object-cover object-top rounded-xl border border-white/10" />
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="总工程师" loading="lazy" class="h-44 w-full object-cover object-top rounded-xl border border-white/10" />
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80" alt="安全工程师" loading="lazy" class="h-44 w-full object-cover object-top rounded-xl border border-white/10" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="bg-charcoal-dark text-neutral-400 border-t border-neutral-800"></footer>
+  <script src="/assets/app.js"></script>
+  <script>initPage("home");</script>
+</body>
+</html>
