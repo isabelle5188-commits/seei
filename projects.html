@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>项目案例 | SEEI 西非电梯工程公司</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: {
+              DEFAULT: '#262626',
+              dark: '#1E1E1E',
+              light: '#333333',
+              text: '#1F2937'
+            },
+            brand: {
+              DEFAULT: '#EA580C',
+              hover: '#C2410C',
+              light: '#FB923C',
+              soft: '#FFF7ED'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', '"Noto Sans SC"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-charcoal-text font-sans antialiased selection:bg-brand selection:text-white overflow-x-hidden">
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 bg-charcoal/95 backdrop-blur-md border-b border-white/10 shadow-md"></header>
+
+  <main class="pt-20">
+    <section id="projects" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 reveal gap-6">
+          <div class="max-w-2xl">
+            <span class="text-brand font-bold text-xs tracking-widest uppercase" data-i18n="proj_eyebrow">OUR PROJECTS</span>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-charcoal mt-2 mb-3" data-i18n="proj_title">西非地区经过验证的标杆电梯工程</h1>
+            <p class="text-slate-600 text-base leading-relaxed" data-i18n="proj_subtitle">在多哥洛美及西非核心城市，我们为商业写字楼、豪华酒店、医院及高端住宅设计、安装与维保耐受高温、高湿及电网波动的高可靠垂直交通系统。</p>
+          </div>
+          <a href="/contact" class="inline-flex items-center gap-2 text-sm font-bold text-brand hover:text-brand-hover shrink-0">
+            <span data-i18n="proj_cta">预约实地案例考察</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="reveal relative h-80 rounded-2xl overflow-hidden group shadow-md">
+            <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=800&q=80" alt="商业写字楼" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/800x640/262626/FFFFFF?text=Commercial+Towers'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-dark via-charcoal-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <h3 class="text-xl font-bold text-white mb-1" data-i18n="proj1_title">商业写字楼</h3>
+              <p class="text-neutral-200 text-xs leading-relaxed" data-i18n="proj1_desc">高频群控调度优化，保障高峰期办公出行畅通。</p>
+            </div>
+          </div>
+
+          <div class="reveal relative h-80 rounded-2xl overflow-hidden group shadow-md">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="豪华酒店" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/800x640/262626/FFFFFF?text=Luxury+Hotels'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-dark via-charcoal-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <h3 class="text-xl font-bold text-white mb-1" data-i18n="proj2_title">豪华酒店</h3>
+              <p class="text-neutral-200 text-xs leading-relaxed" data-i18n="proj2_desc">静音平稳乘坐体验与景观观光梯专项护理。</p>
+            </div>
+          </div>
+
+          <div class="reveal relative h-80 rounded-2xl overflow-hidden group shadow-md">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80" alt="医院与医疗中心" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/800x640/262626/FFFFFF?text=Hospitals+%26+Medical'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-dark via-charcoal-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <h3 class="text-xl font-bold text-white mb-1" data-i18n="proj3_title">医院与医疗中心</h3>
+              <p class="text-neutral-200 text-xs leading-relaxed" data-i18n="proj3_desc">医用梯精准平层、停电应急切换与极速抢修。</p>
+            </div>
+          </div>
+
+          <div class="reveal relative h-80 rounded-2xl overflow-hidden group shadow-md">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80" alt="高端住宅公寓" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://placehold.co/800x640/262626/FFFFFF?text=High-End+Residences'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-dark via-charcoal-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <h3 class="text-xl font-bold text-white mb-1" data-i18n="proj4_title">高端住宅公寓</h3>
+              <p class="text-neutral-200 text-xs leading-relaxed" data-i18n="proj4_desc">长周期高性价比维保，守护业主日常安心出行。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="bg-charcoal-dark text-neutral-400 border-t border-neutral-800"></footer>
+  <script src="/assets/app.js"></script>
+  <script>initPage("projects");</script>
+</body>
+</html>
